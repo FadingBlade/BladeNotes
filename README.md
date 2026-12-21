@@ -10,7 +10,7 @@
 
 ---
 
-A local, offline terminal notes manager with editing, tagging, search, and export.
+AA local, offline terminal notes manager with editing, tagging, search, and export.
 
 ---
 
@@ -49,6 +49,8 @@ notes                          show all commands
 **Windows:** Delete `%USERPROFILE%\.BladeNotes` and remove it from PATH in System Settings.
 
 (Or just run `notes uninstall`)
+
+---
 
 ---
 

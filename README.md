@@ -10,16 +10,6 @@
 
 ---
 
-<div align="center">
-
-**FADING BLADE · SOFTWARE**
-
-[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeNotes) · [Report an issue](https://github.com/FadingBlade/BladeNotes/issues)
-
-</div>
-
----
-
 Local terminal notes manager.
 ## Install
 **Linux / macOS:**

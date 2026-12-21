@@ -10,6 +10,16 @@
 
 ---
 
+<div align="center">
+
+**FADING BLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeNotes) · [Report an issue](https://github.com/FadingBlade/BladeNotes/issues)
+
+</div>
+
+---
+
 Local terminal notes manager.
 ## Install
 **Linux / macOS:**
@@ -59,6 +69,17 @@ notes                          show all commands
 **Windows:** Delete `%USERPROFILE%\.BladeNotes` and remove it from PATH in System Settings.
 
 (Or just run `notes uninstall`)
+
+
+---
+
+<div align="center">
+
+**A Fading Blade project**
+
+[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
 
 
 ---

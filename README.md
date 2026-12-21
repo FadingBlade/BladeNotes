@@ -1,4 +1,4 @@
-# Blade Notes
+# BladeNotes
 
 <div align="center">
 
@@ -10,9 +10,7 @@
 
 ---
 
-AA local, offline terminal notes manager with editing, tagging, search, and export.
-
----
+A local, offline terminal notes manager with editing, tagging, search, and export.
 
 ## Commands
 ```
@@ -58,10 +56,12 @@ notes                          show all commands
 
 ---
 
+---
+
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>

@@ -52,18 +52,6 @@ notes                          show all commands
 
 ---
 
----
-
----
-
----
-
-
-
----
-
----
-
 <div align="center">
 
 **FADINGBLADE · SOFTWARE**

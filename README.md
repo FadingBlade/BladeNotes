@@ -1,4 +1,4 @@
-# BladeNotes
+# Blade Notes
 
 <div align="center">
 
@@ -10,17 +10,7 @@
 
 ---
 
-Local terminal notes manager.
-## Install
-**Linux / macOS:**
-```sh
-curl -fsSL https://raw.githubusercontent.com/FadingBlade/BladeNotes/main/install.sh | sh
-```
-**Windows PowerShell:**
-```powershell
-irm https://raw.githubusercontent.com/FadingBlade/BladeNotes/main/install.ps1 | iex
-```
-The installer detects your OS and installs Python if needed and adds the `notes` command to your PATH.
+A local, offline terminal notes manager with editing, tagging, search, and export.
 
 ---
 
@@ -60,17 +50,9 @@ notes                          show all commands
 
 (Or just run `notes uninstall`)
 
-
 ---
 
-<div align="center">
-
-**A Fading Blade project**
-
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
-
+---
 
 ---
 
